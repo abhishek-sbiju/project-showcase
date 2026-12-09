@@ -6,8 +6,8 @@ Websites, product work, research and learning projects by Abhishek Smitha Biju. 
 
 ## Products
 
-- [Versor](projects/Versor/README.md) — Restaurant websites and digital menus with owner-managed content.
-- [BigO](projects/BigO/README.md) — Invariant combines interactive algorithm study decks with an owner-only personal workspace.
+- [Versor](projects/Versor/README.md) — Websites and QR menus for 7 paying restaurant clients. Public core: [versor-menu-core](https://github.com/abhishek-sbiju/versor-menu-core).
+- [BigO](projects/BigO/README.md) — Invariant: 37 algorithm decks with code-synced visualisers, plus a private Life OS. Public code: [invariant](https://github.com/abhishek-sbiju/invariant).
 
 ## Demos
 
