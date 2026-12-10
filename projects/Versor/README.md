@@ -1,6 +1,6 @@
 # Versor
 
-A web studio building websites and QR menus for restaurants and cafés: **7 paying clients, 13 live builds**. Owners change a price or hide a dish in a Google Sheet, and the QR menu, website and printable menu all update.
+A web agency building websites and QR menus for restaurants and cafés: **7 paying clients, 13 live builds**. Owners change a price or hide a dish in a Google Sheet, and the QR menu, website and printable menu all update.
 
 ## Public code
 
